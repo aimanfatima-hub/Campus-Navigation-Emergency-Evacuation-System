@@ -1,0 +1,3 @@
+Library,Cafeteria
+Cafeteria,Parking
+Examination ,Parking

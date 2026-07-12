@@ -1,0 +1,9 @@
+Library
+Cafeteria
+Parking
+Hostel
+Examination
+Admin Office
+Auditorium
+Mosque
+Ground
